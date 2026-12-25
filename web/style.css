@@ -1,0 +1,87 @@
+﻿*{box-sizing:border-box}
+:root{--ink:#002e23;--line:#c5d2c1;--paper:#fbf9f2;--sage:#e5ebdc;--unit:clamp(14px,1.32vw,22px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:var(--unit)/1.4 "Segoe UI",sans-serif;display:grid;grid-template-columns:22.35% minmax(0,1fr)}
+button,label,select,summary{cursor:pointer}
+button,select,textarea{background:none;border:none;color:inherit;font:inherit;padding:0}
+button,.primary,.options,.brand,.row,header{display:flex;align-items:center}
+button,.primary{justify-content:center;gap:.7em;border-radius:.55em}
+button:hover,summary:hover,.options:hover{background:#c2d8bf66}
+svg{width:1.45em;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+aside{background:var(--sage);height:100dvh;position:sticky;top:0;overflow:auto;padding:2vw 1.65vw 3vw 2.4vw;scrollbar-width:thin}
+.brand,h1,h2,.primary,#sample,#examples button,#online{font-family:Georgia,"Times New Roman",serif}
+.brand{font-size:2.85vw;letter-spacing:-.05em;font-weight:bold;margin:0 0 5vw 1vw;gap:.38em}
+i{width:.95em;height:.95em;transform:rotate(45deg);background:linear-gradient(135deg,#8cad82,#005138 70%);display:grid;place-items:center}
+i:before{content:"";width:55%;height:55%;border:2px solid white;outline:1px solid white;outline-offset:.12em}
+h2,h1,p,ul{margin:0}
+h2{font-size:1.42em;letter-spacing:-.035em;line-height:1.25}
+p,.empty{color:#476459;font-size:.93em;margin:.8em 0}
+#count{margin:.5em 0 1em}
+ul{list-style:none;padding:0;max-height:22vh;overflow:auto}
+li{display:flex;align-items:center;gap:.4em;overflow-wrap:anywhere;font-size:.77em;margin-bottom:1em}
+li button,#clear,#close{margin-left:auto;padding:.35em}
+.primary{color:white;background:linear-gradient(115deg,#004732,#00512f);font-size:1.1em;font-weight:bold;height:2.7em;padding:0 1.45em;letter-spacing:-.03em}
+.primary:hover{background:#086446}
+.upload{position:relative;padding:0;overflow:hidden}
+.upload:focus-within{outline:2px solid teal}
+#file{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#sample,#examples button{border:1px solid var(--line);width:100%;height:2.65em}
+#sample{border-color:#96b599;margin-top:1.25em}
+hr{border:0;border-top:1px solid #90ad91;margin:2em 0 1.35em}
+.row{justify-content:space-between}
+#clear{font-size:.85em}
+#past:not(:empty)+.empty{display:none}
+.empty{text-align:center;font-style:italic}
+.empty svg{display:block;width:2.5em;margin:2.2em auto 1em;stroke-width:1}
+main{min-width:0}
+header{height:max(55px,4.25vw);border-bottom:1px solid var(--line);padding:0 2.2vw;gap:2.2vw;font-size:.93em}
+header button{height:100%;position:relative}
+.active{font-weight:650}
+.active:after{content:"";position:absolute;bottom:3px;width:100%;height:4px;border-radius:4px;background:#00553b}
+#menu{background:var(--sage);width:2.2em;height:2.2em;margin-right:.5em}
+#online{margin-left:auto}
+.ready:before{content:"";display:inline-block;background:#07834b;width:.68em;height:.68em;border-radius:50%;margin-right:.65em}
+#help{border:2px solid;width:1.65em;height:1.65em;border-radius:50%}
+section{padding:3.7vw 3.4vw 3vw 3.7vw;overflow:hidden}
+.hero{position:relative;isolation:isolate;height:14.3vw;color:#3b5850;font:1.65vw/1.4 Georgia,serif}
+.hero:before{content:"";position:absolute;right:-3.4vw;top:-1vw;width:40vw;aspect-ratio:670/245;background:url(reference.png) right 16.52% / 249.55% auto no-repeat;z-index:-1;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%,0 81%,15% 81%,15% 69%,0 69%,0 59%,12% 59%);mask-image:linear-gradient(90deg,transparent 0%,#000 34%)}
+small{font: .86rem Consolas,monospace;color:#00664b;letter-spacing:.05em}
+.hero small{font-size:1.15vw;display:block}
+h1{font-size:6vw;color:#00291f;letter-spacing:-.052em;line-height:1.28}
+form,article,dialog{background:white;border:1px solid #d1d9cd;border-radius:1em;box-shadow:0 .5em 1.8em #332d1613;padding:1em 1em .85em 1.45em;color:#101815}
+textarea{width:100%;height:3.45em;display:block;font-size:1.34em;resize:none;outline:none}
+textarea::placeholder{color:#62736c}
+form:focus-within{border-color:#538e72}
+.options{color:var(--ink);gap:1em;font-weight:600}
+select{max-width:100%;padding-right:.35em}
+#suggest,article{margin-top:1.5em}
+#examples button{margin-top:.6em;padding:0 1.3em;gap:1.4em;text-align:left;font-size:1.06em;color:#101815}
+#examples button:after{content:"↗";margin-left:auto;font-family:Arial;color:var(--ink);font-size:1.3em}
+#examples svg{color:var(--ink)}
+[role=status]:empty{display:none}
+#answer{white-space:pre-line;font:1.18em/1.55 Georgia;margin:.65em 0}
+details{border-top:1px solid var(--line);padding:.7em 0;font-size:.9em}
+#past,article,[role=status]{overflow-wrap:anywhere}
+#past button{border:1px solid #95ab92;padding:.3em .6em;margin-top:.6em}
+dialog{max-width:min(90vw,520px);color:var(--ink)}
+dialog::backdrop{background:#00251966}
+#close{float:right}
+@media(min-width:961px){body.toggle{display:block}body.toggle aside{display:none}}
+@media(max-width:960px){
+body{display:block;font-size:16px}aside{display:none;position:fixed;z-index:3;width:min(82vw,330px);padding:24px;box-shadow:0 0 0 100vw #00291f55}
+.toggle aside{display:block}.brand{font-size:34px;margin-bottom:40px}
+section{padding:36px 4vw}.hero{height:auto;padding-bottom:30px;font-size:2.2vw}.hero:before{right:-4vw;width:50vw}
+h1{font-size:7.6vw}.hero small{font-size:13px}header{padding:0 4vw;gap:4vw}
+}
+@media(max-width:600px){
+body{font-size:14px}#online{font-size:0}#online:before{font-size:14px;margin:0}
+.hero{font-size:16px;padding-top:62px}.hero:before{width:73vw;top:-24px}.hero small{font-size:11px}h1{font-size:10.8vw;margin:.12em 0}
+form{padding:1em}.options{gap:.3em;font-size:.92em}.options svg{display:none}
+form button.primary{padding:0 .9em}textarea{height:5em;font-size:17px}
+#examples button{height:auto;min-height:3.8em;padding:.6em;gap:.7em}
+}
+.hero:before{clip-path:polygon(13% 0,100% 0,100% 100%,0 100%,0 83%,16% 83%,16% 68%,12% 68%,12% 62%,13% 62%);mask-image:linear-gradient(90deg,transparent 11%,#000 38%)}
+h1,.brand,.hero>div{transform:scaleX(.84);transform-origin:left}
+.hero>div{width:118%}
+.brand{width:119%}
+textarea{height:3.65em}
+@media(max-width:600px){textarea{height:5em}.hero:before{mask-image:linear-gradient(90deg,transparent 12%,#000 42%)}}

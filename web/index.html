@@ -1,0 +1,25 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TraceAtlas · Document search</title><link rel="stylesheet" href="/static/style.css?v=3"></head>
+<body><aside id="library">
+<div class="brand"><i></i>TraceAtlas</div>
+<h2>Library</h2><p id="count">Connecting…</p><ul id="files"></ul>
+<label class="primary upload">＋  Add document<input type="file" accept=".txt,.md,.pdf" id="file"></label>
+<p>PDF · TXT · MD<br>Under 6 MB · 80 pages max</p>
+<button id="sample"><svg viewBox="0 0 24 24"><path d="M2 10l3-6h14l3 6v10H2zM2 10h6l2 3h4l2-3h6"/></svg>Load sample runbooks</button>
+<hr><div class="row"><h2>Recent questions</h2><button id="clear" aria-label="Clear history"><svg viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></svg></button></div>
+<div id="past"></div><div class="empty"><svg viewBox="0 0 32 28"><path d="M4 2h24q3 0 3 3v14q0 3-3 3H12l-6 5v-5H4q-3 0-3-3V5q0-3 3-3Z"/><path stroke-width="2.5" d="M10 12h.1m6 0h.1m6 0h.1"/></svg>No recent questions</div>
+</aside>
+<main><header><button id="menu" aria-label="Toggle library" aria-controls="library">☰</button>
+<button id="workspace" class="active">Workspace</button><button id="searchTab">Search</button>
+<span id="online">Connecting</span><button id="help" aria-label="Help">?</button></header>
+<section><div class="hero"><small>HYBRID SEARCH   /   01</small>
+<h1>Ask your library</h1><div>Search across your documents and find answers with sources.</div></div>
+<form><textarea maxlength="600" required placeholder="Ask a question about your documents…" aria-label="Question"></textarea>
+<div class="row"><label class="options"><svg viewBox="0 0 24 24"><path d="M2 5h12m4 0h4M2 12h4m4 0h12M2 19h10m4 0h6"/><circle cx="16" cy="5" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="19" r="2"/></svg><select aria-label="Question context"><option>Hybrid search</option><option disabled>Follow-up search</option></select></label>
+<button class="primary">Search  ↗</button></div></form>
+<p role="status"></p><article hidden><small id="mode"></small><div id="answer"></div><h2>Evidence</h2><div id="hits"></div></article>
+<div id="suggest"><h2>Try a sample question</h2><div id="examples"></div></div>
+</section></main>
+<dialog><button id="close" aria-label="Close">×</button><h2>Using TraceAtlas</h2><p>Add a text-based PDF, TXT or Markdown file. Search for a topic or ask a question. Expand the evidence to check your sources.</p><p>Follow-up search includes your previous question. Recent questions are stored in this browser.</p><small id="models"></small></dialog>
+<script src="/static/app.js?v=3"></script></body></html>

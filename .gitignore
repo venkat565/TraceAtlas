@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.sqlite*
+.venv/
+.env
+.vscode/
+.idea/
+.env.*
+*.db
+*.pem
+*.key
+*.pdf
+!demo/*.pdf
